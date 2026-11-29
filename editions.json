@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-11-29",
+   "numero": 333,
+   "titolo": "Il turno di notte: OpenAI contro-denuncia Apple",
+   "sommario": "Il 27 novembre OpenAI, io Products e due ex dipendenti Apple hanno depositato al tribunale federale di San Jose la risposta alla causa di Apple per segreti industriali e 12 contro-domande: Apple avrebbe fatto pressione sui fornitori comuni (uno avrebbe spostato i lavori per OpenAI al turno di notte) e un ex dipendente avrebbe portato in Apple oltre cento file su un dispositivo inedito. Apple parla di una distrazione; il processo sulla sua causa è fissato al 19 luglio 2027.",
+   "richiami": [
+    "Anthropic: «Claude non è addestrato a sabotare il vostro lavoro»",
+    "TrendForce: i prezzi della DRAM scenderanno solo dal 2028",
+    "Windows 12 può attendere: prima la qualità di Windows 11",
+    "Record su GitHub: oscurati 102.000 repository di un programma per trucchi"
+   ],
+   "stile": "Ispirazione Monocle",
+   "hardware": "TrendForce (27 novembre) prevede rincari dei contratti DRAM sempre più piccoli nel 2027 e cali solo dal primo trimestre 2028 (dal quarto trimestre 2027 nello scenario pessimista), mentre HP lancia in India l'OmniBook Ultra 16 con Nvidia RTX Spark N1X.",
+   "sistemi": "Il capo di Windows Pavan Davuluri dice che Microsoft si concentra sulla qualità di Windows 11 e non dà date per Windows 12; gli aggiornamenti di novembre, attivando la firma NTLM, bloccano alcuni accessi aziendali.",
+   "gaming": "Una segnalazione di Web Sheriff per conto di WeMod ha portato GitHub a oscurare circa 102.000 repository di Wand-Enhancer, il più grande blocco di copie mai registrato; Denuvo intanto non riesce a identificare il cracker voices38.",
+   "pdf": "pdf/NEURALE-2026-11-29.pdf",
+   "rev": 1795934141
+  },
+  {
    "id": "2026-11-28",
    "numero": 332,
    "titolo": "Fermo in dogana: Nvidia sospende i server verso il Sud-Est asiatico",
