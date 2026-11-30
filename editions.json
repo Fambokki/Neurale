@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-11-30",
+   "numero": 334,
+   "titolo": "Autoritratto di Gemini: DeepMind e l'IA che si migliora da sola",
+   "sommario": "In un'intervista al Financial Times del 29 novembre Koray Kavukcuoglu, alla guida di Google DeepMind, attribuisce in parte all'auto-miglioramento ricorsivo i quattro modelli Gemini 4 (Argon, Carbon, Hydrogen, Neon) usciti in cinque settimane, promettendo che la supervisione resterà umana. I dati del rapporto di sicurezza di Argon indicano però un'accelerazione ancora parziale: le modifiche affidate interamente agli agenti sono passate dal 7,5% all'11,9%.",
+   "richiami": [
+    "Huang a Washington: tre audizioni in tre giorni",
+    "GeForce più rare: la voce di un nuovo taglio del 30%",
+    "Windows 11 a dicembre: la ricerca che esegue",
+    "GTA VI, GitHub e il messaggio cancellato"
+   ],
+   "stile": "Ispirazione Vogue / Harper's Bazaar",
+   "hardware": "Secondo Board Channels (indiscrezione ripresa da VideoCardz, non confermata) Nvidia taglierà di un altro 20-30% le forniture di GPU da gioco fino a gennaio, mentre Kioxia e Nvidia provano un rack GB200 NVL72 con 144 SSD (circa 1,1 PB) come memoria aggiuntiva per le GPU.",
+   "sistemi": "Le novità di dicembre di Windows 11 (KB5132057, build 26200/26300.10075) portano una ricerca che esegue azioni e una nuova finestra Esegui; Linus Torvalds ha pubblicato Linux 7.4-rc5 il 29 novembre, con versione finale prevista il 20 dicembre.",
+   "gaming": "Due giorni dopo aver oscurato 3.007 repository del port non ufficiale di GTA VI su richiesta di Take-Two, GitHub ha pubblicato e poi cancellato un messaggio che celebrava AnyPS5, mentre un fork di VIctory è salito in cima alle tendenze di GitHub.",
+   "pdf": "pdf/NEURALE-2026-11-30.pdf",
+   "rev": 1796021114
+  },
+  {
    "id": "2026-11-29",
    "numero": 333,
    "titolo": "Il turno di notte: OpenAI contro-denuncia Apple",
