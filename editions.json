@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-01",
+   "numero": 335,
+   "titolo": "Un limite di velocità per l'IA che si migliora da sola",
+   "sommario": "Il 30 novembre Dario Amodei ha proposto al Congresso cinque principi di legge, tra cui un'attesa di 60–90 giorni prima che un nuovo modello di frontiera possa aiutare a migliorare i successori, e ha rinviato di almeno sei settimane, a gennaio, il pre-addestramento del prossimo modello Anthropic. Poche ore dopo OpenAI ha chiesto soglie di capacità condivise, ma senza numeri né meccanismi di applicazione.",
+   "richiami": [
+    "Nvidia si dà regole: GPU tracciate fuori dagli USA",
+    "Trainium esce da AWS: vendita diretta dalla fine del 2027",
+    "Raspberry Pi OS si rifà ogni giorno per colpa delle falle",
+    "ROB RUN: oltre 200.000 account bannati, ma i bari restano"
+   ],
+   "stile": "Ispirazione Bauhaus / grafica svizzera (Neue Grafik)",
+   "hardware": "Secondo Bloomberg Amazon venderà sistemi Trainium da installare nei data center dei clienti dalla fine del 2027, mentre Nvidia impone ai cloud non statunitensi il tracciamento delle GPU con Fleet Intelligence e crea nuovi ruoli di conformità alla vigilia delle audizioni di Huang al Congresso.",
+   "sistemi": "Raspberry Pi rigenererà ogni giorno le immagini di Raspberry Pi OS e toglie il browser preinstallato, perché gli strumenti di IA fanno emergere decine di falle al giorno; Linux 7.4 è alla rc5 con finale attesa verso il 20 dicembre.",
+   "gaming": "Il free-to-play ROB RUN è invaso dai bari nonostante oltre 200.000 account bannati: Kefir annuncia anti-cheat proprio, Easy Anti-Cheat e ban hardware, mentre le recensioni positive su Steam scendono al 44%.",
+   "pdf": "pdf/NEURALE-2026-12-01.pdf",
+   "rev": 1796106988
+  },
+  {
    "id": "2026-11-30",
    "numero": 334,
    "titolo": "Autoritratto di Gemini: DeepMind e l'IA che si migliora da sola",
