@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-02",
+   "numero": 336,
+   "titolo": "Il reticolo scricchiola ma regge: Claude e l'attacco quantistico teorico alla crittografia post-quantistica",
+   "sommario": "Il 30 novembre (sera, ora USA) Anthropic ha pubblicato quattro articoli teorici sulla crittografia a reticoli, ottenuti con modelli Claude non rilasciati: uno descrive un algoritmo quantistico più veloce dei metodi noti contro i problemi alla base di ML-KEM e ML-DSA, ma solo con chiavi molto più grandi di quelle in uso. Per il CIRG e gli esperti nessun pericolo pratico oggi; Anthropic dice però che cala la sua fiducia di lungo periodo nei reticoli strutturati.",
+   "richiami": [
+    "Nvidia e SpaceX: un Vera Rubin da mettere in orbita",
+    "Amazon Ergo: 1.100 miliardi di parametri a pesi aperti",
+    "Linux arriva sui portatili RTX Spark",
+    "Jagex violata: RuneScape azzera gli autenticatori"
+   ],
+   "stile": "Ispirazione Ray Gun / fanzine brutalista",
+   "hardware": "Al GTC di Washington Nvidia ha presentato con SpaceX Kyber Galaxy, un Vera Rubin NVL72 (72 GPU Rubin, 36 CPU Vera) riprogettato per l'orbita, mentre AWS ha lanciato il chip di inferenza Trainium3SR con SRAM e Intel ha confermato il nome Core Ultra Series 4 per i desktop Nova Lake.",
+   "sistemi": "Nvidia ha annunciato il supporto sperimentale di Ubuntu e Omarchy sui portatili RTX Spark; Apple ha rilasciato le terze beta di iOS e macOS 27.3 e dal 1 dicembre l'app unificata Copilot è obbligatoria sui dispositivi aziendali idonei.",
+   "gaming": "Jagex ha comunicato un accesso non autorizzato ai suoi sistemi (email, hash delle password e dati dei token potenzialmente esposti), ha spento i login per circa 16 ore e azzerato tutti gli autenticatori di RuneScape e Old School RuneScape.",
+   "pdf": "pdf/NEURALE-2026-12-02.pdf",
+   "rev": 1796196236
+  },
+  {
    "id": "2026-12-01",
    "numero": 335,
    "titolo": "Un limite di velocità per l'IA che si migliora da sola",
