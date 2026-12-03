@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-03",
+   "numero": 337,
+   "titolo": "Cancella il codice, batti gli autori: FrontierCS 2 mette gli agenti alla prova della ricerca vera",
+   "sommario": "Il 2 dicembre il gruppo BAIR di Berkeley ha presentato FrontierCS 2: 48 compiti ricavati da articoli pubblicati togliendo il codice del contributo chiave, che gli agenti devono rifare meglio in cinque ore su ogni metrica e carico nascosto. Claude Opus 5.5 ne supera 28, Gemini 4 Carbon e Argon 26, ma per l'indice statistico i primi tre sono quasi alla pari e ogni agente ha avuto un solo tentativo per compito.",
+   "richiami": [
+    "GPT-6.2 Astra espugna il poligono informatico più duro: 12 prove su 12",
+    "Gemini 4 Live risponde a voce in 0,39 secondi",
+    "AMD: la crisi delle memorie sposterà la DRAM dai PC ai server",
+    "Fortnite sbarca su Linux con il nuovo anti-cheat, Steam Deck escluso"
+   ],
+   "stile": "Ispirazione MIT Technology Review",
+   "hardware": "Alla conferenza UBS il CTO di AMD Mark Papermaster ha previsto per il 2027 un calo di ricavi e unità su tutta la gamma PC a causa dei prezzi delle memorie, con la DRAM liberata destinata ai server; AMD ha anche svelato sette APU Ryzen 8000 per AM5, tre con NPU da 16 TOPS, e Nvidia e Cerebras divideranno l'inferenza tra rack GB300 (prefill) e CS-3 (decode).",
+   "sistemi": "Microsoft porterà entro fine anno «Ask Copilot» nella ricerca della barra di Windows 11 solo per chi lo attiva e un documento cita per la prima volta Windows 11 27H2; Google distribuisce la patch di dicembre di Android 17 per i Pixel con otto correzioni.",
+   "gaming": "Il 2 dicembre Epic ha aperto la beta di Fortnite su Linux tramite Proton con Easy Anti-Cheat v2, che usa eBPF invece di un driver nel kernel ma richiede Secure Boot, TPM 2.0 e kernel firmato; Steam Deck e Steam Machine restano esclusi finché Valve non firma SteamOS.",
+   "pdf": "pdf/NEURALE-2026-12-03.pdf",
+   "rev": 1796279404
+  },
+  {
    "id": "2026-12-02",
    "numero": 336,
    "titolo": "Il reticolo scricchiola ma regge: Claude e l'attacco quantistico teorico alla crittografia post-quantistica",
