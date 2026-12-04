@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-04",
+   "numero": 338,
+   "titolo": "Nessuna stanza chiusa: Claude e il problema del sottospazio invariante",
+   "sommario": "Il 2 dicembre Anthropic ha pubblicato su GitHub un articolo firmato da Claude e la sua prova in Lean che propone un controesempio al problema del sottospazio invariante sugli spazi di Hilbert: un operatore su l² senza sottospazi chiusi invarianti non banali. Le prove superano due kernel indipendenti, ma manca ancora la verifica dei matematici e resta il conflitto con i preprint del 2023 di Enflo e Neville.",
+   "richiami": [
+    "Cifratura: l'NSA chiede di passare subito al post-quantistico",
+    "HBM di Samsung più cara del 150% nel 2027? La stima di KB",
+    "Patch Tuesday dell'8 dicembre e Linux Mint 27 in prova",
+    "Forza Horizon 6: 301.000 giocatori nella prima ondata anti-cheat"
+   ],
+   "stile": "Ispirazione Scientific American anni '50",
+   "hardware": "Secondo una stima di KB Securities (1 dicembre) il prezzo medio dell'HBM di Samsung salirà del 150% nel 2027, mentre TrendForce registra cali a pronti per NAND TLC (-8,18%) e DDR4 (-2,66%); MLCommons ha pubblicato MLPerf Client 2.5 con test agentici e circolano indiscrezioni su quattro chip GeForce Rubin.",
+   "sistemi": "Il Patch Tuesday dell'8 dicembre porterà a tutti la nuova ricerca di Windows 11 e a fine dicembre non ci sarà l'aggiornamento di anteprima; Linux Mint 27 è in beta (finale verso Natale) e Alpine 3.25 è uscita con il kernel 7.3.",
+   "gaming": "Il 3 dicembre Playground Games ha avviato la prima grande ondata anti-cheat di Forza Horizon 6: 301.000 giocatori coinvolti, per lo più avvisi e poco più di mille sospensioni o ban; Denuvo ha chiesto altri 90 giorni per identificare voices38.",
+   "pdf": "pdf/NEURALE-2026-12-04.pdf",
+   "rev": 1796367388
+  },
+  {
    "id": "2026-12-03",
    "numero": 337,
    "titolo": "Cancella il codice, batti gli autori: FrontierCS 2 mette gli agenti alla prova della ricerca vera",
