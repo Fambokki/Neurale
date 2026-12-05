@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-05",
+   "numero": 339,
+   "titolo": "La porta socchiusa: DeepSeek mette un cancello ai suoi modelli aperti",
+   "sommario": "Il 3 dicembre DeepSeek ha pubblicato la sintesi della sua politica sui rischi sistemici dell'IA: tre livelli per ambito (attacchi informatici, chimico-biologico, manipolazione, perdita di controllo) e, per i modelli alla pari con la frontiera, niente pesi aperti senza un margine di sicurezza documentato. Il rilascio aperto dal livello 2 in su richiede l'ok di un comitato etico, ma la politica non indica soglie numeriche.",
+   "richiami": [
+    "OpenAI ferma a 50 miliardi: quasi il 20% sotto l'obiettivo",
+    "Kaplan mostra la curva di Anthropic: la perdita da sola non basta",
+    "Nova Lake-S: tutta la gamma al CES? L'indiscrezione",
+    "Rayman Legends Retold aggirato in poche ore"
+   ],
+   "stile": "Ispirazione riviste editoriali giapponesi (Brutus / Casa Brutus)",
+   "hardware": "Secondo il leaker jaykihn0 (Wccftech, VideoCardz; indiscrezione) Intel presenterà al CES 2027 quasi tutta la gamma desktop Nova Lake-S (Core Ultra Series 4, 6-28 core, modelli BFC con fino a 144 MB di bLLC) insieme a Raptor Lake Next; Minisforum lancia l'MS-S1 Max-495 con Ryzen AI Max+ 495 e 192 GB, e il driver Linux AMDGPU riceve il primo supporto GFX13 (RDNA 5).",
+   "sistemi": "Jason Donenfeld ha avviato i lavori su WireGuard v2 con crittografia post-quantistica; Microsoft ha pubblicato nuove build Insider il 4 dicembre (barra a scomparsa migliorata), OpenVPN 2.7.10 corregge tre vulnerabilità e iOS/macOS 27.3 sono alla terza beta.",
+   "gaming": "Rayman Legends Retold (Ubisoft, 3 dicembre) ha visto il suo Denuvo aggirato in poche ore dal gruppo ARTIFACT con il metodo hypervisor, nonostante la versione rafforzata di Denuvo introdotta a ottobre.",
+   "pdf": "pdf/NEURALE-2026-12-05.pdf",
+   "rev": 1796454397
+  },
+  {
    "id": "2026-12-04",
    "numero": 338,
    "titolo": "Nessuna stanza chiusa: Claude e il problema del sottospazio invariante",
