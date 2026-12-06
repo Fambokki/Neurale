@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-06",
+   "numero": 340,
+   "titolo": "La sfera esotica: OpenAI sfida la congettura di Poincaré liscia in 4D",
+   "sommario": "Il 4 dicembre OpenAI ha pubblicato nel suo archivio di matematica sei manoscritti, prodotti da un modello interno non rilasciato, che sostengono di smentire la congettura di Poincaré liscia in quattro dimensioni costruendo sfere esotiche (con omologia di Khovanov e monopoli non abeliani), più una prova in Lean con un argomento diverso. Nessun topologo esterno ha ancora confermato il risultato e un controllo pubblico in Lean è in corso.",
+   "richiami": [
+    "Crittografia: Anthropic e OpenAI promettono il post-quantistico entro giugno 2027",
+    "TSMC mette altri 100 miliardi in Arizona e apre il cantiere della Fab 5",
+    "Copilot Code: Windows costruisce le app che descrivi a parole",
+    "Il falso GTA VI per PC: 124 repository con una trappola dentro"
+   ],
+   "stile": "Ispirazione Wired anni '90 / techno",
+   "hardware": "Il 4 dicembre TSMC ha avviato a Phoenix il cantiere della Fab 5 annunciando altri 100 miliardi di dollari (totale USA 265 miliardi secondo CNBC; Trump ha parlato di 365 e di chip a 1,4 nm), mentre Qualcomm presenterà al MWC 2027 un coprocessore IA per telefoni e secondo un'indiscrezione i desktop Intel Nova Lake-S avranno solo 2 core grafici Xe3.",
+   "sistemi": "Il 5 dicembre Microsoft ha aperto agli Insider di USA e Canada con Microsoft 365 Premium o Pro l'anteprima di Copilot Code, che costruisce app dal linguaggio naturale; Microsoft conferma avvii bloccati su Windows 11 24H2+ con VBS e il vecchio driver PxHlpa64.sys, e Linux 7.4-rc6 è attesa oggi con finale verso il 20 dicembre.",
+   "gaming": "Il 4 dicembre Flare ha documentato 59 account e 124 repository GitHub che spacciavano un finto GTA VI per PC (emulatore PS5 \"KytyPS5\") installando Cobalt Strike, mentre JFrog ha contato oltre 5.000 pagine di cheat falsi su Hugging Face e GitHub che rubano password e sessioni Steam/Roblox.",
+   "pdf": "pdf/NEURALE-2026-12-06.pdf",
+   "rev": 1796541128
+  },
+  {
    "id": "2026-12-05",
    "numero": 339,
    "titolo": "La porta socchiusa: DeepSeek mette un cancello ai suoi modelli aperti",
