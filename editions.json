@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-09",
+   "numero": 343,
+   "titolo": "Lezione chiusa: Claude non studierà più come rompere i lucchetti",
+   "sommario": "L'8 dicembre Anthropic ha vietato l'uso di Claude (Opus 5.5, Fable 5.2, Mythos 5.2, anche per il Cyber Verification Program) per sviluppare attacchi alla crittografia diffusa e ai suoi sostituti post-quantistici, con un impatto stimato sotto lo 0,006% delle sessioni. Il giorno prima il New York Times aveva rivelato che la debolezza trovata dai modelli di Anthropic e OpenAI riguarda la crittografia a curve ellittiche, di gravità ancora non chiarita.",
+   "richiami": [
+    "Nano Banana 3: Google scompone le immagini a strati",
+    "Il Core Ultra 9 4950K a 28 core su Geekbench (indiscrezione)",
+    "Patch Tuesday da record: 1.541 falle corrette",
+    "Portal 2 spegne il co-op online per un sospetto exploit"
+   ],
+   "stile": "Ispirazione Monocle",
+   "hardware": "Il Core Ultra 9 4950K (Nova Lake-S, 28 core: 8 P + 16 E + 4 LP-E, 36 MB di L3) è apparso su Geekbench con +10%/+9% sul Core Ultra 9 285K in Geekbench 5 (indiscrezione), mentre secondo Chosun SK hynix studia una HBM con unità di calcolo nel die di base per il 2030 circa.",
+   "sistemi": "Il Patch Tuesday dell'8 dicembre (KB5135566, build 26300.10248/26200.10248) porta a tutti la nuova ricerca di Windows 11 e corregge 1.541 vulnerabilità secondo BleepingComputer, con una falla di Exchange SE sfruttata e ancora senza patch; Linux 7.4-rc6 è uscita il 6 dicembre con finale attesa il 20 e Apple ha distribuito le release candidate di macOS e iOS 27.3.",
+   "gaming": "Il 7 dicembre Valve ha disattivato il matchmaking cooperativo online di Portal 2 dopo segnalazioni (non confermate) di un exploit di esecuzione di codice da remoto nei vecchi giochi Source; EA valuta di portare l'anti-cheat Javelin su SteamOS.",
+   "pdf": "pdf/NEURALE-2026-12-09.pdf",
+   "rev": 1796800430
+  },
+  {
    "id": "2026-12-06",
    "numero": 340,
    "titolo": "La sfera esotica: OpenAI sfida la congettura di Poincaré liscia in 4D",
