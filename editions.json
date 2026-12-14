@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-14",
+   "numero": 348,
+   "titolo": "Astra apre occhi e orecchie: GPT-6.3 Astra guarda, ascolta e non si ferma",
+   "sommario": "L'11 dicembre OpenAI ha lanciato GPT-6.3 Astra, nuovo modello di punta per ChatGPT e Codex con comprensione nativa di audio e video, una modalità persistente che può lavorare per ore e prezzi API invariati (8/40 dollari per milione di token). La sua scheda di sicurezza lo classifica per la prima volta «Critico» per la sicurezza informatica, mentre il WSJ riferisce che a novembre OpenAI ha mancato gran parte degli obiettivi di ricavo.",
+   "richiami": [
+    "Anthropic: il rischio della ricerca automatica passa a «incerto»",
+    "Nova Lake con 144 MB di cache sfida gli X3D (indiscrezione)",
+    "Windows Hello e chiamate Bluetooth in panne dopo l'update",
+    "Forza Horizon 6: l'anti-cheat ammonisce il padre di Afterburner"
+   ],
+   "stile": "Ispirazione Scientific American anni '50",
+   "hardware": "Il 12 dicembre il Core Ultra 9 4970K BFC (Nova Lake-S, 28 core, 144 MB di Big Last Level Cache, boost 5,5 GHz) è comparso su Geekbench battendo il Ryzen 9 9950X3D2 su un core ma non in multi-core (indiscrezione di OneRaichu via Tom's Hardware); Huawei presenterà a ISSCC 2027 una HBM a 64 canali e 4.096 bit e HP conferma Zen 6 mobile entro l'estate 2027.",
+   "sistemi": "Microsoft ha confermato il 10 e l'11 dicembre che l'aggiornamento di dicembre KB5135566 rompe le chiamate Bluetooth a mani libere (Collegamento al telefono) e, sui PC Intune con politica ESS, l'accesso con Windows Hello; Linux 7.4-rc7 è uscita il 13 dicembre con finale attesa il 20 e Torvalds invita a ignorare il «rumore» delle correzioni generate dall'IA.",
+   "gaming": "L'11 dicembre Guru3D e Club386 hanno riferito che il nuovo anti-cheat di Forza Horizon 6 ha ammonito Unwinder, autore di MSI Afterburner e RTSS, sul suo PC di sviluppo, senza spiegazioni da Playground Games; GTA VI ha vinto il Gioco dell'anno ai Game Awards del 10 dicembre.",
+   "pdf": "pdf/NEURALE-2026-12-14.pdf",
+   "rev": 1797230725
+  },
+  {
    "id": "2026-12-09",
    "numero": 343,
    "titolo": "Lezione chiusa: Claude non studierà più come rompere i lucchetti",
