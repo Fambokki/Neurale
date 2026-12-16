@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-16",
+   "numero": 350,
+   "titolo": "Caduta libera: ChatGPT prende il mouse",
+   "sommario": "Il 14 dicembre OpenAI ha lanciato Skydive nell'app ChatGPT per Mac: guarda lo schermo come un flusso video, ascolta la voce e agisce mentre l'utente sta ancora parlando, con risposte 17-26 volte più rapide del vecchio uso del computer (dato dichiarato da OpenAI) e compiti medi scesi da 11 a 2 minuti. È disponibile per i Pro fuori da SEE, Regno Unito e Svizzera e per i Business Premium; la versione Windows arriverà «presto».",
+   "richiami": [
+    "Anthropic: 43.000 agenti al lavoro per 5.300 dipendenti",
+    "Nvidia ferma in Cina quattro chip che le regole USA consentono",
+    "NemesIIS: un agente IA buca 80 siti pubblici americani",
+    "Denuvo, dicembre nero: EA lo toglie, Voices38 lo aggira"
+   ],
+   "stile": "Ispirazione Wired anni '90 / techno",
+   "hardware": "Secondo Reuters (15 dicembre) Nvidia ha sospeso le spedizioni in Cina di quattro chip IA consentiti dalle regole USA (tra cui L20, RTX Pro 5000 e RTX Pro 6000D) e annullato le spedizioni di prova della RTX Pro 5500; un'indiscrezione di jaykihn0 vuole quasi tutte le tile di calcolo di Nova Lake-S su TSMC N2P (solo la 4P su Intel 18A-P) e TrendForce registra un crollo del 20,46% dei wafer NAND spot.",
+   "sistemi": "Il 14 dicembre Microsoft ha ammesso che l'aggiornamento KB5135566 può fallire con errore 0x800f081f su Windows 11 24H2 e successivi, mentre la falla .NET/IIS NemesIIS (CVE-2026-142748) è stata sfruttata con l'agente Artex contro circa 80 siti pubblici USA; lo stesso giorno sono usciti macOS e iOS 27.3 e le build Insider che da gennaio richiederanno UEFI.",
+   "gaming": "Tra il 7 e il 9 dicembre EA ha tolto Denuvo da quattro vecchi titoli DICE su Steam (con una patch anti-exploit per Battlefront II), mentre il 10-12 dicembre Voices38 ha aggirato Denuvo in Final Fantasy Resonance e nella versione completa di Metaphor: ReFantazio; il 15 Huntress ha segnalato tre famiglie di malware nei falsi GTA VI per PC.",
+   "pdf": "pdf/NEURALE-2026-12-16.pdf",
+   "rev": 1797402445
+  },
+  {
    "id": "2026-12-14",
    "numero": 348,
    "titolo": "Astra apre occhi e orecchie: GPT-6.3 Astra guarda, ascolta e non si ferma",
