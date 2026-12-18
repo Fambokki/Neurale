@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-18",
+   "numero": 352,
+   "titolo": "Il fabbro con la licenza",
+   "sommario": "Il 16 dicembre Google DeepMind ha presentato Gemini Titanium, il suo primo modello dedicato alla difesa informatica: secondo Google ha trovato 140 vulnerabilità sconosciute in Chromium e costruito in 15 minuti un accesso cloud dove 370 ore di agenti precedenti non avevano trovato nulla. È riservato ai partner verificati del nuovo livello Fairwind Beacon, a 6/30 dollari per milione di token.",
+   "richiami": [
+    "Beal, OpenAI dichiara la prova e Lean la accetta (p. 5)",
+    "Mistral 5 apre i pesi, addestrato con Nvidia (p. 8)",
+    "Micron a 63,6 miliardi, il chip di OpenAI sfida Rubin (p. 10)",
+    "Apex Legends, 504 ban hardware sulle console (p. 12)"
+   ],
+   "stile": "Ispirazione The Economist",
+   "hardware": "Il 17 dicembre Micron ha dichiarato 63,61 miliardi di dollari di ricavi nel primo trimestre fiscale 2027 (margine lordo 86,7%, previsione 68 miliardi), mentre SemiAnalysis attribuisce al chip d'inferenza Jalapeño di OpenAI e Broadcom fino a 17 volte la resa per watt di Nvidia Vera Rubin NVL72 su campioni forniti da OpenAI; TSMC (22,6 miliardi) e Samsung (fino a 133 miliardi) hanno annunciato nuove fabbriche a 2 nm in Texas.",
+   "sistemi": "Il 16 dicembre Microsoft ha indicato che per l'errore 0x800f081f dell'aggiornamento KB5135566 di Windows 11 basta spesso la riparazione automatica di Windows Update ma in alcuni casi serve reinstallare Windows; Linux 7.4 è attesa il 20 dicembre e 7.5 porterà QUIC nel kernel e il primo supporto a RDNA5, mentre Gravity Linux arriva in alfa sui Mac M4.",
+   "gaming": "Il 16 dicembre Respawn ha dato un ban hardware a 504 giocatori console di alto livello di Apex Legends che usavano controller non autorizzati, togliendo 6.065.437 punti classificati; il 13 dicembre il nuovo cracker Natsue ha aggirato Denuvo in Persona 4 Golden e Squadron 42 ha la data del 30 giugno 2027.",
+   "pdf": "pdf/NEURALE-2026-12-18.pdf",
+   "rev": 1797575534
+  },
+  {
    "id": "2026-12-16",
    "numero": 350,
    "titolo": "Caduta libera: ChatGPT prende il mouse",
