@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-21",
+   "numero": 355,
+   "titolo": "Cantiere chiuso (agli altri)",
+   "sommario": "Il 18 dicembre Anthropic ha annunciato che dal prossimo modello Opus Claude bloccherà l'aiuto alla ricerca sul pre-addestramento dei modelli linguistici (dati, tokenizzatori, architetture, ottimizzatori, scaling), con ricaduta visibile su un modello precedente, mentre i suoi modelli di ricerca interni restano esenti. La scelta, motivata con la diffusione dei «moltiplicatori di calcolo», ha scatenato le critiche di open source, Nvidia ed Elon Musk.",
+   "richiami": [
+    "OpenAI rivendica la congettura di Birch e Swinnerton-Dyer (p. 5)",
+    "Un modello da 763 miliardi di parametri su un solo chip Ryzen (p. 10)",
+    "Esce Linux 7.4; Defender in tilt sui PC più vecchi (p. 11)",
+    "Ace Combat 8 perde Denuvo, Natsue fa doppietta (p. 12)"
+   ],
+   "stile": "Ispirazione Bauhaus / grafica svizzera (Neue Grafik)",
+   "hardware": "AMD ha mostrato DeepSeek V4.1 Flash (763 miliardi di parametri) in locale su un Ryzen AI Max+ PRO 495 con 192 GB di memoria unificata e la tabella Engram da 135 GB su SSD NVMe, fino a 32 token al secondo (dati AMD); su Geekbench sono comparsi i Core Ultra 7 4850K e Core Ultra 5 4650KF Nova Lake e un campione Zen 6 Medusa Point a 22 core (indiscrezioni), mentre in Cina torna la RTX 3070 Ti con chip GA102 a circa 544 dollari e il Senato USA ha approvato il pacchetto S.6088 sull'export di chip.",
+   "sistemi": "Il 20 dicembre è uscito Linux 7.4 (HDMI 2.1 predefinito e PerfOpt per AMD, primo supporto ad Apple M4, Binder solo in Rust, iomap per Ext4); il motore 1.1.26110.6 di Microsoft Defender andava in crash sui processori senza SSE4.2/POPCNT, corretto con la 1.1.26110.10, e Microsoft ha anticipato a fine 2027 la crittografia post-quantistica per i prodotti critici.",
+   "gaming": "Il 18 dicembre voices38 ha tolto del tutto Denuvo ad Ace Combat 8: Wings of Theve e il nuovo cracker Natsue lo ha fatto con Shin Megami Tensei V: Vengeance e Hatsune Miku: Project DIVA Mega Mix+ nel giro di quattro ore, mentre lo studio MGLA rinuncia a Denuvo per «La guerra dei mondi: Siberia».",
+   "pdf": "pdf/NEURALE-2026-12-21.pdf",
+   "rev": 1797834557
+  },
+  {
    "id": "2026-12-18",
    "numero": 352,
    "titolo": "Il fabbro con la licenza",
