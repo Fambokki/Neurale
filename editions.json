@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-23",
+   "numero": 357,
+   "titolo": "Più in alto, con la rete",
+   "sommario": "Il 21 dicembre Anthropic ha rilasciato Claude Opus 5.6 e Sonnet 5.6 a prezzi invariati (4/20 e 2/10 dollari per milione di token): Opus 5.6 guida quasi tutti i test dichiarati, come il 57,6% su FrontierCode 2.0, e arriva Claude 3D Builds. In cambio, classificatori filtrano le richieste su biologia, sicurezza informatica, crittografia, pre-addestramento e immagini dannose, spesso dirottandole su un modello precedente.",
+   "richiami": [
+    "OpenAI apre Voyager: GPT-Ada solo su invito (p. 5)",
+    "Intel incassa 2,2 miliardi per le GPU Crescent Island (p. 10)",
+    "Linux 7.5 accende il boost e velocizza le chiavette (p. 11)",
+    "Windows 11 gira sulla PS5 modificata: cronaca e limiti (p. 12)"
+   ],
+   "stile": "Ispirazione MIT Technology Review",
+   "hardware": "Il 21 dicembre Intel ha annunciato un ordine da quasi 2,2 miliardi di dollari per le GPU d'inferenza Crescent Island (D270: 32 core Xe3P, 256 XMX, 160 GB LPDDR5X); il 22 Samsung ha presentato l'Exynos 2700 a 2 nm con memoria affiancata, mentre la Camera USA ha approvato 331-0 il pacchetto sull'export dei chip e il WSJ ha raccontato i chip Nvidia vietati camuffati nei file di Alibaba.",
+   "sistemi": "Nella finestra di sviluppo di Linux 7.5 sono entrati il boost attivo di serie nel driver CPPC e una correzione che raddoppia o triplica la scrittura sulle chiavette FAT32 economiche, con il 7.3 confermato kernel LTS fino a ottobre 2028; Microsoft ha dichiarato Windows 11 fino al 20% più reattivo sui PC da 8 GB e Apple ha distribuito le beta riviste di iOS e macOS 27.4.",
+   "gaming": "Il progetto open source PSWloader avvia una ISO ufficiale di Windows 11 sulle PS5 sbloccate (firmware 10.00-13.60), ma i giochi con anticheat a livello kernel non partono; il 20 dicembre 2K ha tolto Denuvo da Marvel's Midnight Suns ed Epic ha vietato l'uso di Fortnite, Rocket League e Fall Guys per addestrare IA.",
+   "pdf": "pdf/NEURALE-2026-12-23.pdf",
+   "rev": 1798007379
+  },
+  {
    "id": "2026-12-21",
    "numero": 355,
    "titolo": "Cantiere chiuso (agli altri)",
