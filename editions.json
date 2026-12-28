@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-28",
+   "numero": 362,
+   "titolo": "Legge senza firma",
+   "sommario": "Il 27 dicembre Trump ha scritto che non firmerà l'Export Controls Modernization Act (S. 6088), approvato 331-0 alla Camera e all'unanimità al Senato, ma che lo lascerà diventare legge: dal 1° gennaio è vietato vendere alla Cina i chip IA più potenti, come le Blackwell di Nvidia. Un messaggio della Casa Bianca ai repubblicani (Axios) parla di rischio di guerra su Taiwan, mentre Pechino minaccia ritorsioni e valuta restrizioni sulle terre rare.",
+   "richiami": [
+    "Un controllo nascosto dentro Claude Desktop, ora spento (p. 6)",
+    "Birch e Swinnerton-Dyer, OpenAI rivendica anche la forma forte (p. 5)",
+    "SK hynix parte per prima con la HBM4E (p. 10)",
+    "Crimson Desert perde Denuvo, di nuovo (p. 12)"
+   ],
+   "stile": "Ispirazione The Economist",
+   "hardware": "Il 27 dicembre SK hynix ha avviato per prima la produzione di HBM4E a 8 strati (32 GB, oltre 16 Gbps per piedino, efficienza +20% sulla HBM4), scelta che può alzare i volumi di circa il 50%, mentre Samsung contesta il primato; MiniMax dichiara che il suo modello M4 ha progettato un acceleratore a 55 nm con strumenti cinesi, provato solo su FPGA.",
+   "sistemi": "Google ha scoperto una porta di servizio nel pacchetto anacron di Debian (CVE-2026-159651, versioni 2.3-46/2.3-53, presente anche in Ubuntu 26.10 e Kali), rimossa il 24 dicembre con la 2.3-53.1; Microsoft lega le funzioni IA di Blocco note e Paint a un abbonamento Microsoft 365 e Linux 7.5 accelera la gestione della memoria sui Ryzen Zen 1-4 togliendo 67 righe di codice.",
+   "gaming": "Il 26 dicembre voices38 ha annunciato di aver aggirato Denuvo anche nella build di dicembre di Crimson Desert Enhanced, espansione compresa, con un metodo senza hypervisor; il jailbreak PS5 CLANKER promesso per Natale non è uscito e il sito torrent EZTV è stato dirottato per diffondere malware.",
+   "pdf": "pdf/NEURALE-2026-12-28.pdf",
+   "rev": 1798439770
+  },
+  {
    "id": "2026-12-25",
    "numero": 359,
    "titolo": "Il soffitto mobile",
