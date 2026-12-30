@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2026-12-30",
+   "numero": 364,
+   "titolo": "Il colpo di Natale",
+   "sommario": "Il 29 dicembre Google ha reso noto che fra il 24 e il 25 dicembre un intruso, sfruttando una vulnerabilità legata alla credenziale di un dipendente, ha copiato da un ambiente cloud di prova il codice di Gemini 4 Hydrogen e Gemini 4 Carbon; Alphabet ha informato la SEC e secondo il Financial Times indaga l'FBI. Google esclude manomissioni e accessi ai dati degli utenti, ma non ha chiarito se siano stati presi anche i pesi dei modelli.",
+   "richiami": [
+    "Langlands, la prova anonima da 18 milioni di righe che nessuno firma (p. 6)",
+    "Grok 4.8 esiste, ma solo per SpaceX e Tesla (p. 8)",
+    "Moore Threads MTT S180: una scheda da gioco con 96 GB (p. 10)",
+    "PS5, il firmware 14.42 cade in nove giorni (p. 12)"
+   ],
+   "stile": "Ispirazione Vogue / Harper's Bazaar",
+   "hardware": "Il 29 dicembre Moore Threads ha presentato la MTT S180 (GPU Lushan a due chip, 96 GB su bus a 768 bit ma solo 920 GB/s di banda, 57,6 TFLOPS FP32 dichiarati, prezzo e consumo non comunicati), mentre trapelano i listini provvisori dei Core Ultra 9 4970K e Ultra 7 4870K Nova Lake e l'indiscrezione che Intel non farà schede da gioco Xe4 Druid.",
+   "sistemi": "La finestra di sviluppo di Linux 7.5 porta ottimizzazioni a memoria, NTFS3, F2FS e zlib e prime prove più veloci su Strix Halo (stabile a fine febbraio), una correzione Microsoft dimezza l'avvio delle VM da 640 vCPU e il 28 dicembre è uscito OpenSSH 10.7 con firme post-quantistiche ibride e chiavi P-384 predefinite.",
+   "gaming": "Il jailbreak della PS5 ha raggiunto il firmware 14.42 nove giorni dopo l'uscita (ElNino il 24 dicembre, nexHEN 1.50 il 25, kstuff-ng 1.06 il 26), mentre giocatori PC di Halo MCC segnalano attacchi di esecuzione remota di codice non verificati e Owlcat rinvia Dark Heresy al 25 febbraio.",
+   "pdf": "pdf/NEURALE-2026-12-30.pdf",
+   "rev": 1798612311
+  },
+  {
    "id": "2026-12-28",
    "numero": 362,
    "titolo": "Legge senza firma",
