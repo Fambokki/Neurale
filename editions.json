@@ -1,6 +1,24 @@
 {
  "editions": [
   {
+   "id": "2027-01-01",
+   "numero": 366,
+   "titolo": "Il fornitore che non doveva sapere",
+   "sommario": "La sera del 31 dicembre Anthropic ha ammesso che da giugno 2024 a dicembre 2026 Claude sul web e Claude Desktop hanno inviato a Sift, fornitore antifrode, i titoli di chat, progetti e artefatti, gli indirizzi delle pagine e in casi limitati la posizione del telefono. È il secondo incidente di privacy in una settimana: il CTO Rahul Patil si è scusato e ha promesso principi di privacy e un controllo di tutti i fornitori.",
+   "richiami": [
+    "SpaceX e Grok: la distillazione che costò l'accesso a Claude (p. 8)",
+    "SK hynix ordina ad ASML scanner per 6,9 miliardi di dollari (p. 10)",
+    "glibc: un difetto di 26 anni scovato con gli agenti (p. 11)",
+    "Watch Dogs: Legion perde Denuvo, la PS Portal diventa Android (p. 12)"
+   ],
+   "stile": "Ispirazione The New Yorker",
+   "hardware": "Il 30 dicembre SK hynix ha annunciato l'acquisto da ASML di scanner DUV per 6,53 miliardi di euro (circa 6,94 miliardi di dollari) entro il 2028, circa 200.000 fette al mese di capacità secondo Omdia, mentre trapela una schermata contestata del Core Ultra 9 4990X Nova Lake (52 core, 288 MB di cache) e nei driver AMD RDNA 5 compaiono possibili APU della PS6.",
+   "sistemi": "La falla glibc CVE-2026-136270, vecchia di 26 anni e trovata da Wakefield con agenti di IA, dà i permessi di root a utenti locali su Debian, Ubuntu, RHEL, Fedora e Arch (corretta l'8 dicembre); Linux 7.5 migliora fino a 4,2 volte la scalabilità delle voci di directory, Nouveau+NVK arriva a circa il 60% del driver NVIDIA e Windows 11 abbandonerà l'avvio da BIOS legacy con il prossimo aggiornamento di funzionalità.",
+   "gaming": "Il 29 dicembre il gruppo MDT ha aggirato Denuvo, VMProtect e Uplay R2 in Watch Dogs: Legion 1.6.3, con correzione dopo 16 ore, mentre Denuvo non ha ancora identificato voices38 nonostante i dati di sette account Steam e il 31 dicembre Andy Nguyen ha pubblicato Q-HEN per installare Android 15 sulla PlayStation Portal con firmware fino alla 7.3.0.",
+   "pdf": "pdf/NEURALE-2027-01-01.pdf",
+   "rev": 1798785398
+  },
+  {
    "id": "2026-12-30",
    "numero": 364,
    "titolo": "Il colpo di Natale",
